@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:#F2B155B0;
+}
+.home {
+    width: 1408px;
+    margin: 0 auto;
+}
+.logo h1{
+    font-size: 70px;
+    color:#fff;
+    margin-top:5vh;
+}
+.home-con {
+    display:flex;
+    justify-content:space-between;
+    margin-top:3vh;
+    margin-bottom:9vh;
+}
+.hc-nav{
+    display:flex;
+    flex-wrap:wrap;
+    align-content:space-between;
+    width: 120px;
+    height:605px;
+    background:#fff;
+    border-radius:10px;
+    padding:40px 25px;
+    /*box-sizing:border-box;*/
+    /*margin:0 auto;*/
+}
+.hc-nav a{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-content:center;
+    width:120px;
+    height:100px;
+    text-align:center;
+    color:#fff;
+    font-size:16px;
+    text-decoration:none;
+    border-radius:10px;
+    background:#F2B155B0;
+}
+.hc-nav a:hover{
+    background:#f2b155;
+}
+.hc-nav a img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto;
+    }
+.hc-nav a span{
+    width:100%;
+    text-align:center;
+    margin-top:10px;
+}
+.hc-text {
+    display:flex;
+    align-items:flex-start;
+    width: 1182px;
+    height: 605px;
+    padding:45px;
+    /*box-sizing:border-box;*/
+    background: #fff;
+    margin-left:56px;
+}
+.hc-text img{
+    width:420px;
+    height:600px;
+}
+.hc-text-con{
+    margin-left:45px;
+    line-height:2.3;
+    margin-top:15px;
+}
+.footer p{
+    text-align:center;
+    font-size:16px;
+    color:#fff;
+    margin-bottom:30px;
+}
+/*Leader*/
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 10%;
+    background:#FFFFFF73;
+}
+.logo h3{
+    color:#f2b155;
+    font-weight:400;
+    font-size:36px;
+}
+.nav a{
+    color:#555555;
+    text-decoration:none;
+    margin-left:81px;
+    font-size:18px;
+}
+.nav a:hover{
+    color:#000;
+    font-weight:600;
+}
+.nav .sactive {
+    color: #000;
+    font-weight: 600;
+}
+.about{
+    width:1280px;
+    background:rgba(255,255,255,0.3);
+    margin-top:95px;
+    border-radius:10px;
+    padding:45px 39px 45px 39px;
+    margin:95px auto 0 auto;
+}
+.about-title{
+    font-weight:400;
+    color:#333333;
+    margin-bottom:35px;
+}
+.about-info-box{
+    display: flex;
+    justify-content:space-between;
+}
+.aib-img img{
+    width:355px;
+    height:169px;
+    margin-left:51px;
+}
+
+.aib-text h3{
+    font-size: 17px;
+    color:#444;
+    margin-bottom: 10px;
+}
+aib-text p {
+    color: #555555;
+    font-size:20px;
+    line-height:1.8;
+    font-weight:400;
+}
+/*个人爱好*/
+/
+*/
+/*个人技能*/
+.about-skill-box {
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.about-skill-box img {
+    width: 140px;
+    height: 140px;
+    margin-right: 30px;
+    
+}
+.hobby-like-box {
+    display: flex;
+    flex-wrap: wrap;
+}
+.hobby-like-box img {
+    width: 140px;
+    height: 140px;
+    margin-right: 30px;
+}
+/*爱好*/
+.hobby-like {
+    margin: 10px 200px ;
+}
+
+.hobby-like-box span {
+    display: inline-black;
+    font-size: 25px;
+    width: 120px;
+    height: 50px;
+    color: #fff;
+    line-height: 50px;
+    text-align: center;
+    background: #47B9DDCC;
+    border-radius: 5px;
+    margin-right: 120px;
+    margin-bottom: 60px;
+}
+.hobby-like-box span:nth-child(2){
+    background:#EBC675CC
+}
+.hobby-like-box span:nth-child(3) {
+    background: #DF4545CC
+}
+.hobby-like-box span:nth-child(4) {
+    background: #F14391CC
+}
+.hobby-like-box span:nth-child(5) {
+    background: #286AE7CC
+}
+.hobby-love-box {
+    display: flex;
+    flex-wrap: wrap;
+}
+.hobby-love-box img {
+    margin-bottom:60px;
+    width: 240px;
+    height: 200px;
+    margin-right: 80px;
+}
+.love img:nth-child(3n+3){
+    margin-right: 0;
+}
+/*日常生活*/
+.life-list{
+    display:flex;
+    background:rgba(255,255,255,0.6);
+    border-radius:8px;
+    padding:20px;
+    margin-bottom:20px;
+}
+.life-list img{
+    width:228px;
+    height:144px;
+}
+.ll-text{
+    margin-left:20px;
+}
+.ll-text h3{
+    color:#333;
+    font-size:20px;
+    margin-bottom:10px;
+}
+.ll-text p{
+    color:#555;
+    font-size:16px;
+    line-height:1.8;
+}
